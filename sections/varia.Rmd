@@ -2,15 +2,8 @@
 output: html_document
 ---
 
-\setlength{\parindent}{0in}
-\setlength{\leftskip}{0in}
-\normalsize
 
-# Varia
-
-<!-- ## Professional Affiliations -->
-
-\scriptsize
+# 其他情況
 
 ```{r Affiliations, eval=FALSE}
 data <- rbind(
@@ -35,13 +28,15 @@ detailed_entries(data, with, when, .protect = FALSE)
 
 <!-- Positive & moral psychology, contemplative practices, Theory of Mind, empathy, self-regulatory strength, Self-Determination Theory, bodily self-consciousness -->
 
-## Technical Skills
 
-R, Rstudio, Rmarkdown, Shiny, GitHub, Inquisit, Wowchemy, Netlify, SPSS, Qualtrics, Survey Monkey, LimeSurvey, Inkscape
+## 工作語言
 
-## Languages
+普通話、英文、粵語
 
-French (native), English (fluent)
+
+## 興趣愛好
+
+跑步、籃球、武術
 
 <!-- ## Activities and Interests -->
 

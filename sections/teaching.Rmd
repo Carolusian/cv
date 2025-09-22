@@ -10,16 +10,23 @@ output: html_document
 cat("\\pagebreak")
 ```
 
-# Teaching
+# 授課經驗
 
 ```{r Teaching}
 data <- rbind(
   
   tibble(
-    what = "La psychologie des attitudes [The psychology of attitudes]", #PSY5610
-    when = "Winter 2019",
-    with = "Université du Québec à Montréal",
-    where = "Montréal, Québec, Canada",
+    what = "ECON7910 - Data Visualization with Storytelling课程助理研究員及联合讲师", #PSY5610
+    when = "2020-2021",
+    with = "香港浸會大學, 工商管理學院",
+    where = "中國, 香港",
+    details = c("Undergraduate university class (38 students)",
+                "Average lecturer rating by students: 93.92\\%")),
+  tibble(
+    what = "Data Visualization with R客座講師", #PSY5610
+    when = "2017-2018",
+    with = "香港浸會大學, 傳理學院",
+    where = "中國, 香港",
     details = c("Undergraduate university class (38 students)",
                 "Average lecturer rating by students: 93.92\\%"))
 )

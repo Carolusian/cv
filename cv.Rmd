@@ -1,22 +1,25 @@
 ---
-name: Rémi
-surname: Thériault
-profilepic: "img/profile.png"
-position: "PhD Student"
-qualifications: "MSc"
-address: "Université du Québec à Montréal, Montréal, Québec, Canada"
-phone: (438) 995-7648
-www: remi-theriault.com
-email: "theriault.remi@courrier.uqam.ca"
-twitter: rempsyc
-github: rempsyc
+header-includes:
+  - \usepackage{xeCJK}  
+  - \usepackage{amsmath}  
+  - \setCJKmainfont{Songti TC}
+name: 陳 申
+# surname: 
+profilepic: "img/charlie_chen.png"
+position: "見習律師"
+qualifications: "PCLL, J.D., MSL"
+# address: "RD, 22/F, Tower 1, The Capitol, Lohas Park"
+address: "香港將軍澳日出康城首都一座22樓RD室"
+phone: (852) 6844-3964
+# www: cv.charliechen.cc
+email: "charlie.chenshen@gmail.com"
+# twitter: rempsyc
+# github: rempsyc
 # linkedin: rempsyc
-
-aboutme: |
-  \RaggedRight My training and interests lie at the intersection of social psychology, neuroscience, and positive psychology. Over the past decade, my research has focused on developing and testing innovative psychological interventions to positively transform our relationships to others and the world. In my postdoctoral research, I attempt to reduce political polarization by appealing to shared social identities. I am also passionate about open science, reproducible science, metascience, and data science using R (this CV was made in R too).
-
+#aboutme: |
 date: "`r format(Sys.time(), '%B %Y')`"
-headcolor: "6FA3CE" # my shirt on the profil pic is 839AC4, but we take a bit lighter for better look
+# headcolor: "6FA3CE" # my shirt on the profil pic is 839AC4, but we take a bit lighter for better look
+headcolor: "000000" # my shirt on the profil pic is 839AC4, but we take a bit lighter for better look
 urlcolor: blue
 linkcolor: blue
 output: 
@@ -32,7 +35,7 @@ knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
 #######################
 
 # Whether to print a shortened version of the CV
-short <- FALSE
+short <- TRUE
 
 ########################
 #### PACKAGE SETUP #####
@@ -87,54 +90,18 @@ author.name <- "rém thériault"
 ```{r Education parent, child=c('sections/education.Rmd')}
 ```
 
-```{r Publications parent, child=c('sections/publications.Rmd')}
-```
-
-```{r Software parent, child=c('sections/software.Rmd')}
-```
-
-```{r Grants parent, child=c('sections/grant.Rmd')}
+```{r Work parent, child=c('sections/work.Rmd')}
 ```
 
 \pagebreak
-
-```{r Awards parent, child=c('sections/awards.Rmd')}
-```
 
 ```{r Teaching parent, child=c('sections/teaching.Rmd')}
 ```
 
-```{r Preprints parent, child=c('sections/preprints.Rmd'), eval = !short}
+```{r Leadership parent, child=c('sections/leadership.Rmd')}
 ```
 
-```{r Invited talks parent, child=c('sections/invited_talks.Rmd'), eval = !short}
+```{r Varia parent, child=c('sections/varia.Rmd')}
 ```
 
-```{r Conference talks parent, child=c('sections/conference_talks.Rmd'), eval = !short}
-```
 
-```{r Conference posters parent, child=c('sections/conference_posters.Rmd'), eval = !short}
-```
-
-```{r Academic service parent, child=c('sections/service.Rmd'), eval = !short}
-```
-
-```{r Blogs parent, child=c('sections/blogs.Rmd'), eval = !short}
-```
-
-\pagebreak
-
-```{r Media coverage parent, child=c('sections/media_coverage.Rmd'), eval = !short}
-```
-
-```{r Other experience parent, child=c('sections/other_experience.Rmd'), eval = !short}
-```
-
-```{r Leadership parent, child=c('sections/leadership.Rmd'), eval = !short}
-```
-
-```{r Varia parent, child=c('sections/varia.Rmd'), eval = TRUE}
-```
-
-```{r credit parent, child=c('sections/credit.Rmd'), eval = !short}
-```

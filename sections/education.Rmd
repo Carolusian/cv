@@ -2,58 +2,45 @@
 output: html_document
 ---
 
-# Education
+# 教育背景
 
 ```{r Education}
 data <- rbind(
   
   tibble(
-    what = "Postdoc (Psychology - Social)",
-    when = "2025/01 - 2026-12",
-    with = "New York University, Social Identity and Morality Lab",
-    where = "New York, New York, USA",
-    details = "Supervisor: Jay Van Bavel"), 
+    what = "法學專業證書(PCLL)",
+    when = "2015/10",
+    with = "香港城市大學, 法學院",
+    where = "中國, 香港",
+    details = ""), 
   
   tibble(
-    what = "PhD (Psychology - Social)", # - 120 credits
-    when = "2018/09 - 2024-12",
-    with = "Université du Québec à Montréal, Social Resilience Lab",
-    where = "Montréal, Québec, Canada",
-    details = c(# "GPA: 4.30/4.30",
-                "Advisory Committee: 
-                                    Stéphane Dandeneau (supervisor), 
-                                    Frédérick Philippe,
-                                    Simon Grégoire, \\&
-                                    Bassam Khoury")), 
+    what = "法律博士(JD)", # - 120 credits
+    when = "2014/5",
+    with = "香港城市大學, 法學院",
+    where = "中國, 香港",
+    details = ""), 
 
   tibble(
-    what = "Master of Science (Psychiatry - Social \\& Transcultural)", # - 45 credits
-    when = "2016/09 - 2018/08",
-    with = "McGill University, Cognitive Neuroscience Lab",
-    where = "Montréal, Québec, Canada",
-    details = c(# "GPA: 4.00/4.00",
-                "Advisory Committee: 
-                                    Amir Raz (supervisor), 
-                                    Jennifer Bartz, 
-                                    Donald Taylor, \\&
-                                    Samuel Veissière")),
+    what = "法律理論法学碩士(MLS, Distinction)", # - 45 credits
+    when = "2012/11",
+    with = "維也納大學, 法學院",
+    where = "奥地利, 維也納",
+    details = ""), 
   
   tibble(
-    what = "Bachelor of Arts (Psychology, 
-    Behavioral Science, \\&
-    Sociology)", # - 120 credits
-    when = "2013/01 - 2016/04",
-    with = "McGill University, Cognitive Neuroscience Lab",
-    where = "Montréal, Québec, Canada",
-    details = c(# "GPA: 3.76/4.00 (Distinction – top 25\\%; note: 120 credits is equivalent to 40 classes)",
-                "Supervisor: Amir Raz")))
+    what = "資訊科技理學碩士(MSc)", # - 120 credits
+    when = "2009/11",
+    with = "香港科技大學, 工學院",
+    where = "中國, 香港",
+    details = ""),
   
-  # tibble(
-  #   what = "College Diploma (Social Sciences)",
-  #   when = "2010/08 - 2012/09",
-  #   with = "Cégep Édouard-Montpetit",
-  #   where = "Longueuil, Québec, Canada",
-  #   details = "Cote R: 30.754 (\\textit{Group Mean} = 22.95)"))
+  tibble(
+    what = "計算機科學與技術工學學士(BEng), 輔修法學",
+    when = "2008/7",
+    with = "北京化工大學, 信息科學與技術學院",
+    where = "中國, 北京",
+    details = ""))
 
  if (short) {
    data <- data[1:7, ]

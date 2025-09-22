@@ -1,0 +1,32 @@
+---
+output: html_document
+---
+
+# 工作經驗
+
+```{r Work}
+work <- tribble(
+    ~title, ~unit, ~startMonth, ~startYear, ~endMonth, ~endYear, ~where, ~detail,
+    "見習律師", "陳和李律師事務所CHEN & LEE LAW OFFICE", 9, 2023, NA, "至今", "中國, 香港", "參與可換股債券、股權轉讓等資本市場交易，協助草擬及審閱相關交易文件",
+    "見習律師", "陳和李律師事務所CHEN & LEE LAW OFFICE", 9, 2023, NA, "至今", "中國, 香港", "就香港上市公司的信息披露要求提供法律意見，協助客戶遵守《上市規則》第13、14及14A章的各項規定",
+    "見習律師", "陳和李律師事務所CHEN & LEE LAW OFFICE", 9, 2023, NA, "至今", "中國, 香港", "處理法律盡職調查工作，包括公司查冊、訴訟查冊及草擬法律意見書",
+    "見習律師", "陳和李律師事務所CHEN & LEE LAW OFFICE", 9, 2023, NA, "至今", "中國, 香港", "支援民事訴訟及仲裁事務，包括草擬法庭文件、準備訴訟文件冊及出席法庭聆訊協助經辦律師",
+    "見習律師", "陳和李律師事務所CHEN & LEE LAW OFFICE", 9, 2023, NA, "至今", "中國, 香港", "準備公證文件及就跨境法律事務與中國委托公證人進行協調",
+    "工程與技術主管", "獅瀚環球金融有限公司 Lion Global Financial Limited", 8, 2021, "/8", "2023", "中國, 香港", "獅瀚環球金融有限公司及元宇證券有限公司資訊科技核心職能主管(Manager-in-Charge)", 
+    "工程與技術主管", "獅瀚環球金融有限公司 Lion Global Financial Limited", 8, 2021, "/8", "2023", "中國, 香港", "妥善處理及答復SFC審查期間的問題和信息請求", 
+    "工程與技術主管", "獅瀚環球金融有限公司 Lion Global Financial Limited", 8, 2021, "/8", "2023", "中國, 香港", "協調內部技術團隊、外部供應商以及HKEX", 
+    "平台架構師", "獅瀚環球金融有限公司 Lion Global Financial Limited", 6, 2020, "/8", "2021", "中國, 香港", "負責IT基礎設施和運營框架設計、開發及維護",
+    "首席工程師", "獅子財經(香港)有限公司 Lion Finance (Hong Kong) Limited", 4, 2017, "/5", "2018", "中國, 香港", "分布式金融新聞聚合系統設計與開發",
+    "高級數據工程師", "端傳媒 Initium Media Technology Limited", 11, 2015, "/3", "2017", "中國, 香港", "數據分析及数据管道開發維護",
+    "兼職軟件開發工程師", "通域存網有限公司 UDomain Web Hosting Company Limited", 9, 2011, "/10", "2015", "中國, 香港", "設計並實現虛擬機管理平台的核心接口",
+    "全職軟件開發工程師", "通域存網有限公司 UDomain Web Hosting Company Limited", 9, 2009, "/9", "2011", "中國, 香港", "域名管理系统及郵件系統的開發與維護"
+)
+work %>%
+  detailed_entries(
+    with = title,
+    what = unit,
+    why = detail,
+    when = glue::glue("{startYear}/{startMonth} - {endYear}{endMonth} ",.na = ""),
+    where = where
+  )
+```
