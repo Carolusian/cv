@@ -1,0 +1,25 @@
+---
+output: html_document
+---
+
+# Work Preferences
+
+```{r Preferences}
+work <- tribble(
+    ~title, ~unit, ~startMonth, ~startYear, ~endMonth, ~endYear, ~where, ~detail,
+    "", "In order of priority, my preferences for the divisions are:", NA, NA, "", "", "", "Law Reform Commission Secretariat",
+    "", "In order of priority, my preferences for the divisions are:", NA, NA, "", "", "", "Law Drafting Division",
+    "", "In order of priority, my preferences for the divisions are:", NA, NA, "", "", "", "Civil Division",
+    "", "In order of priority, my preferences for the divisions are:", NA, NA, "", "", "", "International Law Division",
+    "", "In order of priority, my preferences for the divisions are:", NA, NA, "", "", "", "Constitutional and Policy Affairs Division",
+    "", "In order of priority, my preferences for the divisions are:", NA, NA, "", "", "", "Prosecutions Division"
+)
+work %>%
+  detailed_entries(
+    with = title,
+    what = unit,
+    why = detail,
+    when = glue::glue("{startYear}/{startMonth} - {endYear}{endMonth} ",.na = ""),
+    where = where
+  )
+```

@@ -16,7 +16,7 @@ cat("\\pagebreak")
 data <- rbind(
   
   tibble(
-    what = "ECON7910 - Data Visualization with Storytelling课程助理研究員及联合讲师", #PSY5610
+    what = "ECON7910 - Data Visualization with Storytelling課程助理研究員及聯合講師", #PSY5610
     when = "2020-2021",
     with = "香港浸會大學, 工商管理學院",
     where = "中國, 香港",

@@ -1,0 +1,43 @@
+---
+output: html_document
+---
+
+
+# MISCELLANEOUS
+
+```{r Affiliations, eval=FALSE}
+data <- rbind(
+  
+  tibble(
+    when = "2021/01  – Present",
+    with = "Institut des sciences cognitives (UQAM)"),
+  
+  tibble(
+    when = "2016/09 – Present",
+    with = "International Positive Psychology Association"),
+  
+  tibble(
+    when = "2015/09 – Present",
+    with = "Canadian Positive Psychology Association")
+)
+
+detailed_entries(data, with, when, .protect = FALSE)
+```
+
+<!-- ## Research Interests -->
+
+<!-- Positive & moral psychology, contemplative practices, Theory of Mind, empathy, self-regulatory strength, Self-Determination Theory, bodily self-consciousness -->
+
+
+## Working Languages 
+
+Mandarin, English, Cantonese
+
+## Hobbies 
+
+Running, Basketball, Martial Arts
+
+
+<!-- ## Activities and Interests -->
+
+<!-- Martial arts, breakdancing, skateboarding, gymnastics, bouldering -->

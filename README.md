@@ -75,3 +75,5 @@ My long CV is available for demonstration here:
 
 My short CV is available for demonstration here:
 <https://remi-theriault.com/cv_short.pdf>
+
+<https://github.com/rempsyc/cv.git>

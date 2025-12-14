@@ -6,7 +6,7 @@ header-includes:
 name: 陳 申
 # surname: 
 profilepic: "img/charlie_chen.png"
-position: "見習律師"
+# position: "見習律師"
 qualifications: "PCLL, J.D., MSL"
 # address: "RD, 22/F, Tower 1, The Capitol, Lohas Park"
 address: "香港將軍澳日出康城首都一座22樓RD室"
@@ -90,10 +90,11 @@ author.name <- "rém thériault"
 ```{r Education parent, child=c('sections/education.Rmd')}
 ```
 
-```{r Work parent, child=c('sections/work.Rmd')}
+```{r Professional parent, child=c('sections/professional_qualification.Rmd')}
 ```
 
-\pagebreak
+```{r Work parent, child=c('sections/work.Rmd')}
+```
 
 ```{r Teaching parent, child=c('sections/teaching.Rmd')}
 ```

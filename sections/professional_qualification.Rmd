@@ -1,0 +1,23 @@
+---
+output: html_document
+---
+
+# 專業資格
+
+```{r Professional}
+data <- rbind(
+  
+  tibble(
+    what = "香港律師",
+    when = "",
+    with = "實習完成日期: 2025年8月31日; 獲認許日期: 2025年11月1日",
+    where = "中國, 香港",
+    details = ""))
+
+ if (short) {
+   # data <- data[1:7, ]
+   data$details <- NA
+ }
+ 
+detailed_entries(data, with, when, what, where, details, .protect = FALSE)
+```

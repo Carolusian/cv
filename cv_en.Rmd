@@ -1,0 +1,112 @@
+---
+header-includes:
+  - \usepackage{xeCJK}  
+  - \usepackage{amsmath}  
+  - \setCJKmainfont{Songti TC}
+name: CHEN, Shen (陳 申)
+# surname: 
+profilepic: "img/charlie_chen.png"
+# position: "見習律師"
+qualifications: "PCLL, J.D., MSL"
+address: "Flat, RD, 22/F, Tower 1, The Capitol, Lohas Park, Tseung Kwan O, Hong Kong"
+# address: "香港將軍澳日出康城首都一座22樓RD室"
+phone: (852) 6844-3964
+# www: cv.charliechen.cc
+email: "charlie.chenshen@gmail.com"
+# twitter: rempsyc
+# github: rempsyc
+# linkedin: rempsyc
+#aboutme: |
+date: "`r format(Sys.time(), '%B %Y')`"
+# headcolor: "6FA3CE" # my shirt on the profil pic is 839AC4, but we take a bit lighter for better look
+headcolor: "000000" # my shirt on the profil pic is 839AC4, but we take a bit lighter for better look
+urlcolor: blue
+linkcolor: blue
+output: 
+  vitae::awesomecv:
+    page_total: true
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+
+#######################
+#### SHORT VERSION ####
+#######################
+
+# Whether to print a shortened version of the CV
+short <- TRUE
+
+########################
+#### PACKAGE SETUP #####
+########################
+
+# Required packages
+library(vitae)
+library(dplyr)
+
+# For Google scholar data/visualization
+library(scholar)
+library(ggplot2)
+library(forcats)
+library(patchwork)
+library(see)
+library(rsvg)
+library(kableExtra)
+
+# To format links throughout the CV
+source("files/format_links.R")
+
+########################
+#### GOOGLE SCHOLAR ####
+########################
+
+# Specify your Google scholar profile
+scholar.profile <- "NrfwEncAAAAJ" # Get it from your Google Scholar profile URL
+
+# Specify your Google scholar short author name
+author.name <- "rém thériault"
+# Note: correct name may vary (e.g., if you inconsistently used middle name initials)
+# Dominique Makowski's was simply "d makowski", so the pattern is unclear 
+# But usually it seems 1-3 letters from first name plus full last name
+
+# When in doubt, the correct author name can be obtained through:
+# source("files/get_scholar_name.R") # (after defining 'scholar.profile' above)
+
+# Name inconsistencies should be corrected manually in file 'files/make_data_impact.R' (lines 14-16).
+
+########################
+##### INSTRUCTIONS #####
+########################
+
+# Change the order of sections below as desired.
+# Edit the individual files ("childs") to edit the content as desired.
+# Add `eval = !short` to code chunks to make them optional for the short version
+
+# See all instructions and tips here: https://github.com/rempsyc/cv
+
+```
+
+```{r Education parent, child=c('sections_en/education.Rmd')}
+```
+
+```{r Professional parent, child=c('sections_en/professional_qualification.Rmd')}
+```
+
+```{r Work parent, child=c('sections_en/work.Rmd')}
+```
+
+```{r Teaching parent, child=c('sections_en/teaching.Rmd')}
+```
+
+```{r, include = FALSE}
+# Preferences parent, child=c('sections_en/work_preferences.Rmd')}
+```
+
+```{r Leadership parent, child=c('sections_en/leadership.Rmd')}
+```
+
+```{r Varia parent, child=c('sections_en/varia.Rmd')}
+```
+
+

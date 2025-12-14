@@ -1,0 +1,59 @@
+---
+output: html_document
+---
+
+# Education
+
+```{r Education}
+data <- rbind(
+  
+  tibble(
+    what = "POSTGRADUATE CERTIFICATE IN LAWS (PCLL)",
+    when = "2015/10",
+    with = "City University of Hong Kong, School of Law",
+    where = "HKSAR",
+    details = ""), 
+  
+  tibble(
+    what = "JURIS DOCTOR (JD)", # - 120 credits
+    when = "2014/5",
+    with = "City University of Hong Kong, School of Law",
+    where = "HKSAR",
+    details = ""), 
+
+  tibble(
+    what = "MASTER OF LEGAL STUDIES (MLS, Distinction)", # - 45 credits
+    when = "2012/11",
+    with = "University of Vienna, Faculty of Law, Austria",
+    where = "Vienna, Austria",
+    details = ""), 
+  
+  tibble(
+    what = "MASTER OF SCIENCE (MSc) IN INFORMATION TECHNOLOGY", # - 120 credits
+    when = "2009/11",
+    with = "The Hong Kong University of Science and Technology, School of Engineering",
+    where = "HKSAR",
+    details = ""),
+  
+  tibble(
+    what = "BACHELOR OF ENGINEERING IN COMPUTER SCIENCE AND TECHNOLOGY, Minor in Law",
+    when = "2008/7",
+    with = "Beijing University of Chemical Technology, College of Information Science and Technology",
+    where = "Beijing",
+    details = "")
+  
+  # tibble(
+  #   what = "",
+  #   when = "",
+  #   with = "* copies of transcripts and certificates are enclosed",
+  #   where = "",
+  #   details = "")
+  )
+
+ if (short) {
+   data <- data[1:7, ]
+   data$details <- NA
+ }
+ 
+detailed_entries(data, with, when, what, where, details, .protect = FALSE)
+```

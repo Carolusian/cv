@@ -1,0 +1,39 @@
+---
+output: html_document
+---
+
+\setlength{\parindent}{0in}
+\setlength{\leftskip}{0in}
+\normalsize
+
+```{r, results = "asis", eval = FALSE}
+cat("\\pagebreak")
+```
+
+# Teaching Experience
+
+```{r Teaching}
+data <- rbind(
+  
+  tibble(
+    what = "Research Associate and Co-lecturer for ECON7910 - Data Visualization with Storytelling", #PSY5610
+    when = "2020-2021",
+    with = "Hong Kong Baptist University, School of Business",
+    where = "HKSAR",
+    details = c("Undergraduate university class (38 students)",
+                "Average lecturer rating by students: 93.92\\%")),
+  tibble(
+    what = "Guest Lecturer for Data Visualization with R", #PSY5610
+    when = "2017-2018",
+    with = "Hong Kong Baptist University, School of Communication",
+    where = "HKSAR",
+    details = c("Undergraduate university class (38 students)",
+                "Average lecturer rating by students: 93.92\\%"))
+)
+
+if (short) {
+   data$details <- NA
+}
+
+detailed_entries(data, with, when, what, where, details, .protect = FALSE)
+```
