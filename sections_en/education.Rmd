@@ -9,35 +9,35 @@ data <- rbind(
   
   tibble(
     what = "POSTGRADUATE CERTIFICATE IN LAWS (PCLL)",
-    when = "2015/10",
+    when = "2014/9 - 2015/10",
     with = "City University of Hong Kong, School of Law",
     where = "HKSAR",
     details = ""), 
   
   tibble(
     what = "JURIS DOCTOR (JD)", # - 120 credits
-    when = "2014/5",
+    when = "2011/9 - 2014/7",
     with = "City University of Hong Kong, School of Law",
     where = "HKSAR",
     details = ""), 
 
   tibble(
     what = "MASTER OF LEGAL STUDIES (MLS, Distinction)", # - 45 credits
-    when = "2012/11",
+    when = "2012/3 - 2012/11",
     with = "University of Vienna, Faculty of Law, Austria",
     where = "Vienna, Austria",
     details = ""), 
   
   tibble(
     what = "MASTER OF SCIENCE (MSc) IN INFORMATION TECHNOLOGY", # - 120 credits
-    when = "2009/11",
+    when = "2008/9 - 2009/11",
     with = "The Hong Kong University of Science and Technology, School of Engineering",
     where = "HKSAR",
     details = ""),
   
   tibble(
     what = "BACHELOR OF ENGINEERING IN COMPUTER SCIENCE AND TECHNOLOGY, Minor in Law",
-    when = "2008/7",
+    when = "2004/9 - 2008/7",
     with = "Beijing University of Chemical Technology, College of Information Science and Technology",
     where = "Beijing",
     details = "")

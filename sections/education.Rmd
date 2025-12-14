@@ -9,35 +9,35 @@ data <- rbind(
   
   tibble(
     what = "法學專業證書(PCLL)",
-    when = "2015/10",
+    when = "2014/9 - 2015/10",
     with = "香港城市大學, 法學院",
     where = "中國, 香港",
     details = ""), 
   
   tibble(
     what = "法律博士(JD)", # - 120 credits
-    when = "2014/5",
+    when = "2011/9 - 2014/7",
     with = "香港城市大學, 法學院",
     where = "中國, 香港",
     details = ""), 
 
   tibble(
     what = "法律理論法学碩士(MLS, Distinction)", # - 45 credits
-    when = "2012/11",
+    when = "2012/3 - 2012/11",
     with = "維也納大學, 法學院",
     where = "奥地利, 維也納",
     details = ""), 
   
   tibble(
     what = "資訊科技理學碩士(MSc)", # - 120 credits
-    when = "2009/11",
+    when = "2008/9 - 2009/11",
     with = "香港科技大學, 工學院",
     where = "中國, 香港",
     details = ""),
   
   tibble(
     what = "計算機科學與技術工學學士(BEng), 輔修法學",
-    when = "2008/7",
+    when = "2004/9 - 2008/7",
     with = "北京化工大學, 信息科學與技術學院",
     where = "中國, 北京",
     details = ""))
