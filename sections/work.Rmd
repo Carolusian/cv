@@ -7,7 +7,8 @@ output: html_document
 ```{r Work}
 work <- tribble(
     ~title, ~unit, ~startMonth, ~startYear, ~endMonth, ~endYear, ~where, ~detail,
-    "顧問律師(須待取得職業證書)", "陳和李律師事務所CHEN & LEE LAW OFFICE", 11, 2025, NA, "至今", "中國, 香港", NA,
+    "顧問律師(職業證書已在辦理)", "陳和李律師事務所CHEN & LEE LAW OFFICE", 11, 2025, NA, "至今", "中國, 香港", NA,
+    # "顧問律師", "陳和李律師事務所CHEN & LEE LAW OFFICE", 11, 2025, NA, "至今", "中國, 香港", NA,
     "見習律師", "陳和李律師事務所CHEN & LEE LAW OFFICE", 9, 2023, "/8", "2025", "中國, 香港", "參與可換股債券、股權轉讓等資本市場交易，協助草擬及審閱相關交易文件",
     "見習律師", "陳和李律師事務所CHEN & LEE LAW OFFICE", 9, 2023, "/8", "2025", "中國, 香港", "就香港上市公司的信息披露要求提供法律意見，協助客戶遵守《上市規則》第13、14及14A章的各項規定",
     "見習律師", "陳和李律師事務所CHEN & LEE LAW OFFICE", 9, 2023, "/8", "2025", "中國, 香港", "處理法律盡職調查工作，包括公司查冊、訴訟查冊及草擬法律意見書",

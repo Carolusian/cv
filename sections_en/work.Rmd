@@ -7,7 +7,8 @@ output: html_document
 ```{r Work}
 work <- tribble(
     ~title, ~unit, ~startMonth, ~startYear, ~endMonth, ~endYear, ~where, ~detail,
-    "CONSULTANT (Pending Issuance of Practising Certificate)", "CHEN & LEE LAW OFFICE", 11, 2025, NA, "Present", "HKSAR", NA,
+    "CONSULTANT (Practising Certificate Application in Progress)", "CHEN & LEE LAW OFFICE", 11, 2025, NA, "Present", "HKSAR", NA,
+    # "CONSULTANT", "CHEN & LEE LAW OFFICE", 11, 2025, NA, "Present", "HKSAR", NA,
     "TRAINEE SOLICITOR", "CHEN & LEE LAW OFFICE", 9, 2023, "/8", "2025", "HKSAR", "Participated in capital market transactions such as convertible bonds and share transfers; assisted in drafting and reviewing related transaction documents.",
     "TRAINEE SOLICITOR", "CHEN & LEE LAW OFFICE", 9, 2023, "/8", "2025", "HKSAR", "Advised on disclosure requirements for Hong Kong listed companies, assisting clients in complying with Chapters 13, 14, and 14A of the Listing Rules.",
      "TRAINEE SOLICITOR", "CHEN & LEE LAW OFFICE", 9, 2023, "/8", "2025", "HKSAR", "Conducted legal due diligence, including company searches and litigation searches, and drafted legal opinions.",

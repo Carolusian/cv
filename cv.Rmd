@@ -104,5 +104,3 @@ author.name <- "rém thériault"
 
 ```{r Varia parent, child=c('sections/varia.Rmd')}
 ```
-
-
